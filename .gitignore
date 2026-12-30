@@ -1,0 +1,37 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+coverage
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor temporary files
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and local caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Browser recordings, screenshots and test artifacts
+*.mp4
+*.webm
+playwright-report/
+test-results/
+screenshots/
