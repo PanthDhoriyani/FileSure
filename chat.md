@@ -1066,3 +1066,45 @@ Completed **Stage 4 — Step 4**:
 **Assistant**
 
 Appended Turns 26–36 to `chat.md` (grounded in the actual conversation transcript log) as a supplementary working log. Note: `chat.md` remains a summary/working log — genuine full, unedited exports still belong in `ai-chats/`. `filings.json` remains untouched.
+
+---
+
+### Turn 37
+
+**User** *(2026-12-30 20:46 IST)*
+
+> commit it to github
+
+**Assistant**
+
+Staged, committed, and pushed the repository to `origin/main` (`https://github.com/PanthDhoriyani/FileSure.git`):
+- Commit: `87e3c92` — `Add FileSure company intelligence app, tests, and documentation` (`5a3d4a8..87e3c92 main -> main`)
+- `77` files changed (`16,356` insertions): `.gitignore`, `README.md`, `ai-chats/README.md`, `chat.md`, `index.html`, `package.json`, `package-lock.json`, `tsconfig.json`, `vite.config.ts`, and all source/test files under `src/`.
+- Working tree clean; `filings.json` unchanged (`BA2E47F2F4185975D3F34483F1397BAF8E0A6DB06C57D84D1BADDD862DADFF1C`).
+- Reminded user to manually add full, unedited AI exports to `ai-chats/` and optionally fix the local Git author email typo (`gmial.com`).
+
+---
+
+### Turn 38
+
+**User** *(2026-12-31 15:26 IST)*
+
+> update the git repo there is one change i have made currently
+
+**Assistant**
+
+Checked `git status` and `git diff` (only `README.md` modified, `+4` lines adding `### working site` with `https://file-sure-khaki.vercel.app`). Staged, committed, and pushed to `origin/main`:
+- Commit: `1679a28` — `Add live site link to README` (`87e3c92..1679a28 main -> main`).
+- No other files were modified or staged.
+
+---
+
+### Turn 39
+
+**User** *(2026-12-31 15:29 IST)*
+
+> update chat.md from where it is left
+
+**Assistant**
+
+Appended Turns 37–39 to `chat.md` (grounded in the actual conversation transcript). Existing Turns 1–36 were left intact, and `filings.json` remains untouched. `chat.md` is not committed or pushed yet.

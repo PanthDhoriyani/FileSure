@@ -35,3 +35,7 @@ pnpm-debug.log*
 playwright-report/
 test-results/
 screenshots/
+
+# VitePress documentation cache and output
+ai-journal/.vitepress/cache/
+ai-journal/.vitepress/dist/
