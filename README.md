@@ -115,6 +115,10 @@ Open the local URL printed by Vite (typically `http://localhost:5173`).
 
 https://file-sure-khaki.vercel.app
 
+### ai chats
+
+https://filesureaijournal.vercel.app
+
 ### Available Scripts
 
 | Script | Command | Description |
